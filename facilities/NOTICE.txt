@@ -1,0 +1,7 @@
+운동 시설 자료 / Facility data
+
+출처: Overture Maps Foundation, Places 테마, 릴리스 2026-12-16.0.
+이용 조건: CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/). 이 자료에는 OpenStreetMap 자료가 들어 있지 않아요.
+Source: Overture Maps Foundation, Places theme, release 2026-12-16.0. License: CDLA-Permissive-2.0. Contains no OpenStreetMap data.
+
+이 파일들은 이름과 좌표만 담은 가공본이에요. 국내 공식 등록 자료(체육시설업 인허가 등)가 아니라서 빠진 곳, 닫은 곳, 위치가 어긋난 곳이 있을 수 있어요.
